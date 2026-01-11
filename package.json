@@ -1,0 +1,25 @@
+{
+  "name": "obsidian-link-card-preview",
+  "version": "1.0.0",
+  "description": "Display internal Obsidian links as customizable cards with properties, thumbnails, and content sections",
+  "main": "main.js",
+  "scripts": {
+    "dev": "echo 'Development mode - copy main.js, styles.css, and manifest.json to your vault/.obsidian/plugins/link-card-preview/'",
+    "build": "echo 'Build complete - ready for distribution'",
+    "version": "node version-bump.mjs && git add manifest.json versions.json"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "link-card",
+    "preview",
+    "cards",
+    "visual",
+    "frontmatter"
+  ],
+  "author": "klissan",
+  "license": "MIT",
+  "devDependencies": {
+    "obsidian": "latest"
+  }
+}

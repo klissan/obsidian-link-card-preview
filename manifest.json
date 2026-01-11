@@ -1,0 +1,10 @@
+{
+	"id": "link-card-preview",
+	"name": "Link Card Preview",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Display internal links as customizable cards with properties, thumbnails, and content sections.",
+	"author": "klissan",
+	"authorUrl": "https://github.com/klissan",
+	"isDesktopOnly": false
+}

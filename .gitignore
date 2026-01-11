@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Build files
+*.js.map
+*.css.map
+
+# Development
+.DS_Store
+.vscode/
+.idea/
+
+# npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Distribution
+dist/
+
+# Local development
+.obsidian/
+data.json
